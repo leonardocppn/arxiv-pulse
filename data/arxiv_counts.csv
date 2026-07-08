@@ -1,0 +1,311 @@
+category,label,year,count
+hep-th,High Energy Physics – Theory,1995,3095
+hep-th,High Energy Physics – Theory,1996,3429
+hep-th,High Energy Physics – Theory,1997,3649
+hep-th,High Energy Physics – Theory,1998,3890
+hep-th,High Energy Physics – Theory,1999,3900
+hep-th,High Energy Physics – Theory,2000,4277
+hep-th,High Energy Physics – Theory,2001,4406
+hep-th,High Energy Physics – Theory,2002,4686
+hep-th,High Energy Physics – Theory,2003,4644
+hep-th,High Energy Physics – Theory,2004,4735
+hep-th,High Energy Physics – Theory,2005,4704
+hep-th,High Energy Physics – Theory,2006,4823
+hep-th,High Energy Physics – Theory,2007,5105
+hep-th,High Energy Physics – Theory,2008,5029
+hep-th,High Energy Physics – Theory,2009,5267
+hep-th,High Energy Physics – Theory,2010,5842
+hep-th,High Energy Physics – Theory,2011,5721
+hep-th,High Energy Physics – Theory,2012,5754
+hep-th,High Energy Physics – Theory,2013,5845
+hep-th,High Energy Physics – Theory,2014,6194
+hep-th,High Energy Physics – Theory,2015,6326
+hep-th,High Energy Physics – Theory,2016,6256
+hep-th,High Energy Physics – Theory,2017,6233
+hep-th,High Energy Physics – Theory,2018,6456
+hep-th,High Energy Physics – Theory,2019,6848
+hep-th,High Energy Physics – Theory,2020,7213
+hep-th,High Energy Physics – Theory,2021,7127
+hep-th,High Energy Physics – Theory,2022,7167
+hep-th,High Energy Physics – Theory,2023,7308
+hep-th,High Energy Physics – Theory,2024,7790
+hep-th,High Energy Physics – Theory,2025,8166
+hep-ph,High Energy Physics – Phenomenology,1995,3446
+hep-ph,High Energy Physics – Phenomenology,1996,3941
+hep-ph,High Energy Physics – Phenomenology,1997,4253
+hep-ph,High Energy Physics – Phenomenology,1998,4721
+hep-ph,High Energy Physics – Phenomenology,1999,5042
+hep-ph,High Energy Physics – Phenomenology,2000,5223
+hep-ph,High Energy Physics – Phenomenology,2001,5339
+hep-ph,High Energy Physics – Phenomenology,2002,5442
+hep-ph,High Energy Physics – Phenomenology,2003,5180
+hep-ph,High Energy Physics – Phenomenology,2004,5352
+hep-ph,High Energy Physics – Phenomenology,2005,5172
+hep-ph,High Energy Physics – Phenomenology,2006,5244
+hep-ph,High Energy Physics – Phenomenology,2007,5380
+hep-ph,High Energy Physics – Phenomenology,2008,5460
+hep-ph,High Energy Physics – Phenomenology,2009,5609
+hep-ph,High Energy Physics – Phenomenology,2010,6161
+hep-ph,High Energy Physics – Phenomenology,2011,6704
+hep-ph,High Energy Physics – Phenomenology,2012,6553
+hep-ph,High Energy Physics – Phenomenology,2013,6814
+hep-ph,High Energy Physics – Phenomenology,2014,6741
+hep-ph,High Energy Physics – Phenomenology,2015,6965
+hep-ph,High Energy Physics – Phenomenology,2016,6830
+hep-ph,High Energy Physics – Phenomenology,2017,6545
+hep-ph,High Energy Physics – Phenomenology,2018,6680
+hep-ph,High Energy Physics – Phenomenology,2019,6871
+hep-ph,High Energy Physics – Phenomenology,2020,6936
+hep-ph,High Energy Physics – Phenomenology,2021,7309
+hep-ph,High Energy Physics – Phenomenology,2022,7663
+hep-ph,High Energy Physics – Phenomenology,2023,7390
+hep-ph,High Energy Physics – Phenomenology,2024,7851
+hep-ph,High Energy Physics – Phenomenology,2025,8355
+gr-qc,General Relativity & QC,1995,1096
+gr-qc,General Relativity & QC,1996,1217
+gr-qc,General Relativity & QC,1997,1412
+gr-qc,General Relativity & QC,1998,1707
+gr-qc,General Relativity & QC,1999,1889
+gr-qc,General Relativity & QC,2000,1977
+gr-qc,General Relativity & QC,2001,2048
+gr-qc,General Relativity & QC,2002,2203
+gr-qc,General Relativity & QC,2003,2365
+gr-qc,General Relativity & QC,2004,2582
+gr-qc,General Relativity & QC,2005,2689
+gr-qc,General Relativity & QC,2006,2858
+gr-qc,General Relativity & QC,2007,3073
+gr-qc,General Relativity & QC,2008,3039
+gr-qc,General Relativity & QC,2009,3391
+gr-qc,General Relativity & QC,2010,3909
+gr-qc,General Relativity & QC,2011,4113
+gr-qc,General Relativity & QC,2012,4068
+gr-qc,General Relativity & QC,2013,4182
+gr-qc,General Relativity & QC,2014,4367
+gr-qc,General Relativity & QC,2015,4658
+gr-qc,General Relativity & QC,2016,4538
+gr-qc,General Relativity & QC,2017,4597
+gr-qc,General Relativity & QC,2018,4804
+gr-qc,General Relativity & QC,2019,5288
+gr-qc,General Relativity & QC,2020,5806
+gr-qc,General Relativity & QC,2021,6014
+gr-qc,General Relativity & QC,2022,6103
+gr-qc,General Relativity & QC,2023,6543
+gr-qc,General Relativity & QC,2024,6843
+gr-qc,General Relativity & QC,2025,7567
+quant-ph,Quantum Physics,1995,437
+quant-ph,Quantum Physics,1996,604
+quant-ph,Quantum Physics,1997,856
+quant-ph,Quantum Physics,1998,1255
+quant-ph,Quantum Physics,1999,1584
+quant-ph,Quantum Physics,2000,1853
+quant-ph,Quantum Physics,2001,2262
+quant-ph,Quantum Physics,2002,2549
+quant-ph,Quantum Physics,2003,2905
+quant-ph,Quantum Physics,2004,3129
+quant-ph,Quantum Physics,2005,3399
+quant-ph,Quantum Physics,2006,3503
+quant-ph,Quantum Physics,2007,3624
+quant-ph,Quantum Physics,2008,3692
+quant-ph,Quantum Physics,2009,4076
+quant-ph,Quantum Physics,2010,4867
+quant-ph,Quantum Physics,2011,5433
+quant-ph,Quantum Physics,2012,5942
+quant-ph,Quantum Physics,2013,5970
+quant-ph,Quantum Physics,2014,6236
+quant-ph,Quantum Physics,2015,6490
+quant-ph,Quantum Physics,2016,6739
+quant-ph,Quantum Physics,2017,7036
+quant-ph,Quantum Physics,2018,7471
+quant-ph,Quantum Physics,2019,8303
+quant-ph,Quantum Physics,2020,9316
+quant-ph,Quantum Physics,2021,10281
+quant-ph,Quantum Physics,2022,10909
+quant-ph,Quantum Physics,2023,11964
+quant-ph,Quantum Physics,2024,13745
+quant-ph,Quantum Physics,2025,15991
+nucl-th,Nuclear Theory,1995,786
+nucl-th,Nuclear Theory,1996,929
+nucl-th,Nuclear Theory,1997,1101
+nucl-th,Nuclear Theory,1998,1358
+nucl-th,Nuclear Theory,1999,1472
+nucl-th,Nuclear Theory,2000,1526
+nucl-th,Nuclear Theory,2001,1459
+nucl-th,Nuclear Theory,2002,1553
+nucl-th,Nuclear Theory,2003,1682
+nucl-th,Nuclear Theory,2004,1643
+nucl-th,Nuclear Theory,2005,1609
+nucl-th,Nuclear Theory,2006,1551
+nucl-th,Nuclear Theory,2007,1661
+nucl-th,Nuclear Theory,2008,1577
+nucl-th,Nuclear Theory,2009,1672
+nucl-th,Nuclear Theory,2010,2182
+nucl-th,Nuclear Theory,2011,2321
+nucl-th,Nuclear Theory,2012,2411
+nucl-th,Nuclear Theory,2013,2364
+nucl-th,Nuclear Theory,2014,2350
+nucl-th,Nuclear Theory,2015,2389
+nucl-th,Nuclear Theory,2016,2416
+nucl-th,Nuclear Theory,2017,2301
+nucl-th,Nuclear Theory,2018,2322
+nucl-th,Nuclear Theory,2019,2428
+nucl-th,Nuclear Theory,2020,2597
+nucl-th,Nuclear Theory,2021,2407
+nucl-th,Nuclear Theory,2022,2335
+nucl-th,Nuclear Theory,2023,2485
+nucl-th,Nuclear Theory,2024,2642
+nucl-th,Nuclear Theory,2025,2799
+cs.LG,Machine Learning,1995,0
+cs.LG,Machine Learning,1996,0
+cs.LG,Machine Learning,1997,2
+cs.LG,Machine Learning,1998,7
+cs.LG,Machine Learning,1999,25
+cs.LG,Machine Learning,2000,36
+cs.LG,Machine Learning,2001,23
+cs.LG,Machine Learning,2002,44
+cs.LG,Machine Learning,2003,30
+cs.LG,Machine Learning,2004,39
+cs.LG,Machine Learning,2005,67
+cs.LG,Machine Learning,2006,77
+cs.LG,Machine Learning,2007,84
+cs.LG,Machine Learning,2008,131
+cs.LG,Machine Learning,2009,230
+cs.LG,Machine Learning,2010,335
+cs.LG,Machine Learning,2011,469
+cs.LG,Machine Learning,2012,1339
+cs.LG,Machine Learning,2013,1407
+cs.LG,Machine Learning,2014,1739
+cs.LG,Machine Learning,2015,2490
+cs.LG,Machine Learning,2016,3576
+cs.LG,Machine Learning,2017,5252
+cs.LG,Machine Learning,2018,10499
+cs.LG,Machine Learning,2019,19293
+cs.LG,Machine Learning,2020,25890
+cs.LG,Machine Learning,2021,26532
+cs.LG,Machine Learning,2022,28721
+cs.LG,Machine Learning,2023,33021
+cs.LG,Machine Learning,2024,39787
+cs.LG,Machine Learning,2025,46005
+cs.AI,Artificial Intelligence,1995,27
+cs.AI,Artificial Intelligence,1996,28
+cs.AI,Artificial Intelligence,1997,20
+cs.AI,Artificial Intelligence,1998,30
+cs.AI,Artificial Intelligence,1999,33
+cs.AI,Artificial Intelligence,2000,125
+cs.AI,Artificial Intelligence,2001,67
+cs.AI,Artificial Intelligence,2002,120
+cs.AI,Artificial Intelligence,2003,133
+cs.AI,Artificial Intelligence,2004,165
+cs.AI,Artificial Intelligence,2005,156
+cs.AI,Artificial Intelligence,2006,169
+cs.AI,Artificial Intelligence,2007,193
+cs.AI,Artificial Intelligence,2008,277
+cs.AI,Artificial Intelligence,2009,382
+cs.AI,Artificial Intelligence,2010,477
+cs.AI,Artificial Intelligence,2011,786
+cs.AI,Artificial Intelligence,2012,1135
+cs.AI,Artificial Intelligence,2013,1730
+cs.AI,Artificial Intelligence,2014,1027
+cs.AI,Artificial Intelligence,2015,1117
+cs.AI,Artificial Intelligence,2016,1945
+cs.AI,Artificial Intelligence,2017,2816
+cs.AI,Artificial Intelligence,2018,4280
+cs.AI,Artificial Intelligence,2019,4759
+cs.AI,Artificial Intelligence,2020,7418
+cs.AI,Artificial Intelligence,2021,12523
+cs.AI,Artificial Intelligence,2022,14806
+cs.AI,Artificial Intelligence,2023,21856
+cs.AI,Artificial Intelligence,2024,33037
+cs.AI,Artificial Intelligence,2025,45140
+cs.CL,Computation & Language (NLP),1995,225
+cs.CL,Computation & Language (NLP),1996,202
+cs.CL,Computation & Language (NLP),1997,164
+cs.CL,Computation & Language (NLP),1998,113
+cs.CL,Computation & Language (NLP),1999,58
+cs.CL,Computation & Language (NLP),2000,122
+cs.CL,Computation & Language (NLP),2001,79
+cs.CL,Computation & Language (NLP),2002,66
+cs.CL,Computation & Language (NLP),2003,55
+cs.CL,Computation & Language (NLP),2004,54
+cs.CL,Computation & Language (NLP),2005,25
+cs.CL,Computation & Language (NLP),2006,52
+cs.CL,Computation & Language (NLP),2007,66
+cs.CL,Computation & Language (NLP),2008,70
+cs.CL,Computation & Language (NLP),2009,91
+cs.CL,Computation & Language (NLP),2010,86
+cs.CL,Computation & Language (NLP),2011,125
+cs.CL,Computation & Language (NLP),2012,225
+cs.CL,Computation & Language (NLP),2013,334
+cs.CL,Computation & Language (NLP),2014,557
+cs.CL,Computation & Language (NLP),2015,832
+cs.CL,Computation & Language (NLP),2016,1692
+cs.CL,Computation & Language (NLP),2017,2399
+cs.CL,Computation & Language (NLP),2018,3729
+cs.CL,Computation & Language (NLP),2019,5393
+cs.CL,Computation & Language (NLP),2020,7125
+cs.CL,Computation & Language (NLP),2021,8083
+cs.CL,Computation & Language (NLP),2022,8971
+cs.CL,Computation & Language (NLP),2023,13601
+cs.CL,Computation & Language (NLP),2024,20689
+cs.CL,Computation & Language (NLP),2025,23756
+cs.CV,Computer Vision,1995,0
+cs.CV,Computer Vision,1996,0
+cs.CV,Computer Vision,1997,0
+cs.CV,Computer Vision,1998,3
+cs.CV,Computer Vision,1999,4
+cs.CV,Computer Vision,2000,15
+cs.CV,Computer Vision,2001,5
+cs.CV,Computer Vision,2002,16
+cs.CV,Computer Vision,2003,25
+cs.CV,Computer Vision,2004,35
+cs.CV,Computer Vision,2005,31
+cs.CV,Computer Vision,2006,38
+cs.CV,Computer Vision,2007,61
+cs.CV,Computer Vision,2008,85
+cs.CV,Computer Vision,2009,147
+cs.CV,Computer Vision,2010,293
+cs.CV,Computer Vision,2011,380
+cs.CV,Computer Vision,2012,579
+cs.CV,Computer Vision,2013,862
+cs.CV,Computer Vision,2014,1342
+cs.CV,Computer Vision,2015,2264
+cs.CV,Computer Vision,2016,3631
+cs.CV,Computer Vision,2017,5724
+cs.CV,Computer Vision,2018,8591
+cs.CV,Computer Vision,2019,11601
+cs.CV,Computer Vision,2020,15340
+cs.CV,Computer Vision,2021,17203
+cs.CV,Computer Vision,2022,19692
+cs.CV,Computer Vision,2023,24523
+cs.CV,Computer Vision,2024,30584
+cs.CV,Computer Vision,2025,34978
+stat.ML,Statistics – ML,1995,0
+stat.ML,Statistics – ML,1996,0
+stat.ML,Statistics – ML,1997,0
+stat.ML,Statistics – ML,1998,0
+stat.ML,Statistics – ML,1999,0
+stat.ML,Statistics – ML,2000,0
+stat.ML,Statistics – ML,2001,0
+stat.ML,Statistics – ML,2002,1
+stat.ML,Statistics – ML,2003,0
+stat.ML,Statistics – ML,2004,2
+stat.ML,Statistics – ML,2005,1
+stat.ML,Statistics – ML,2006,0
+stat.ML,Statistics – ML,2007,43
+stat.ML,Statistics – ML,2008,102
+stat.ML,Statistics – ML,2009,163
+stat.ML,Statistics – ML,2010,251
+stat.ML,Statistics – ML,2011,432
+stat.ML,Statistics – ML,2012,1151
+stat.ML,Statistics – ML,2013,1187
+stat.ML,Statistics – ML,2014,1359
+stat.ML,Statistics – ML,2015,1823
+stat.ML,Statistics – ML,2016,2643
+stat.ML,Statistics – ML,2017,4052
+stat.ML,Statistics – ML,2018,8396
+stat.ML,Statistics – ML,2019,12751
+stat.ML,Statistics – ML,2020,12768
+stat.ML,Statistics – ML,2021,5228
+stat.ML,Statistics – ML,2022,4989
+stat.ML,Statistics – ML,2023,5332
+stat.ML,Statistics – ML,2024,5908
+stat.ML,Statistics – ML,2025,6391

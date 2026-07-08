@@ -1,0 +1,10 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Fetch log (the CSV data IS versioned, so the notebook runs out of the box)
+data/fetch.log
